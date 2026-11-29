@@ -1,0 +1,265 @@
+/* @theme tealus */
+/* @auto-scaling true */
+/*
+ * Tealus pitch theme — OSS adopters deck
+ * 第1段(2026-11-29 LP班): 見た目のリニューアル。枚数/順番/本文/音声は不変。
+ * brand: teal #00B4A0 (LP と統一)。明背景7割 / 暗背景3割 の章リズム。
+ */
+@import 'default';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  --teal:       #00B4A0;
+  --teal-deep:  #00796B;
+  --teal-tint:  #E6F7F5;
+  --ink:        #16212E;
+  --ink-2:      #22303F;
+  --text:       #253238;
+  --text-2:     #5C7079;
+  --paper:      #FFFFFF;
+  --paper-alt:  #F4F9F8;
+  --line:       #DCE6E4;
+  --warn:       #C8553D;
+
+  --font-ja: 'Inter', 'Noto Sans JP', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Noto Sans JP', monospace;
+}
+
+/* ---------- base section (light, top-aligned) ---------- */
+section {
+  font-family: var(--font-ja);
+  font-weight: 400;
+  background: var(--paper);
+  color: var(--text);
+  padding: 58px 74px 66px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-size: 27px;
+  line-height: 1.62;
+  letter-spacing: 0.005em;
+}
+
+section * { font-variant-numeric: tabular-nums; }
+
+/* small section label above the heading (uses the heading's own text; decorative line) */
+section h2 {
+  font-weight: 900;
+  font-size: 42px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin: 0 0 6px;
+  padding-bottom: 14px;
+  border-bottom: 3px solid var(--teal);
+  align-self: flex-start;
+}
+section h3 { font-weight: 700; font-size: 30px; color: var(--text); margin: 18px 0 6px; }
+section h4 { font-weight: 700; font-size: 25px; color: var(--teal-deep); margin: 14px 0 4px; }
+
+section p, section li { font-size: 27px; }
+section ul, section ol { margin: 10px 0; padding-left: 1.3em; }
+section li { margin: 7px 0; }
+section li::marker { color: var(--teal-deep); }
+
+strong { font-weight: 800; color: var(--teal-deep); }
+a { color: var(--teal-deep); text-decoration: none; border-bottom: 1px solid var(--teal); }
+
+/* ---------- takeaway callout: final paragraph that contains a strong ----------
+   (Marp appends <footer>/pagination as the section's last children, so use
+    :last-of-type to catch the final <p>, not :last-child.) */
+section > p:last-of-type:has(> strong) {
+  margin-top: 20px;
+  margin-bottom: 0;
+  padding: 15px 22px;
+  background: var(--teal-tint);
+  border-left: 7px solid var(--teal);
+  border-radius: 4px;
+  font-size: 29px;
+  line-height: 1.45;
+  color: var(--text);
+}
+section > p:last-of-type:has(> strong) strong { color: var(--teal-deep); }
+/* opt-out for slides where the final strong line is not a conclusion */
+section.no-takeaway > p:last-of-type:has(> strong) {
+  background: none; border-left: 0; padding: 0; margin-top: 10px; font-size: 27px;
+}
+
+/* ---------- tables ---------- */
+section table {
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 23px;
+  width: 100%;
+  border: 0;
+}
+section table th, section table td {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 11px 16px;
+  text-align: left;
+  vertical-align: middle;
+}
+section table th {
+  color: var(--text-2);
+  font-weight: 700;
+  border-bottom: 2px solid var(--text-2);
+  background: transparent;
+}
+section table td:first-child, section table th:first-child {
+  font-weight: 700; color: var(--text);
+}
+
+/* comparison table: compact so dense tables (7 rows) + takeaway fit one slide */
+section.compare table { font-size: 20px; margin: 8px 0; }
+section.compare table th, section.compare table td { padding: 7px 14px; }
+section.compare > p:last-of-type:has(> strong) { font-size: 25px; padding: 12px 20px; margin-top: 12px; }
+section.compare h2 { font-size: 38px; margin-bottom: 2px; padding-bottom: 10px; }
+
+/* comparison footnote (italic line under the table) */
+section.compare em { font-size: 19px; color: var(--text-2); font-style: normal; }
+section.compare p:has(> em) { margin: 4px 0 2px; }
+
+/* comparison table: highlight the final (Tealus) column */
+section.compare table th:last-child,
+section.compare table td:last-child {
+  background: var(--teal-tint);
+  border-top: 3px solid var(--teal);
+  border-bottom: 1px solid #CDEAE6;
+  font-weight: 800;
+  color: var(--teal-deep);
+  text-align: center;
+}
+section.compare table th:last-child { color: var(--teal-deep); }
+section.compare table td:not(:first-child) { text-align: center; }
+
+/* ---------- code / terminal ---------- */
+section pre {
+  background: var(--ink);
+  color: #E8EEF2;
+  border-radius: 10px;
+  padding: 24px 26px;
+  font-family: var(--font-mono);
+  font-size: 21px;
+  line-height: 1.5;
+  box-shadow: 0 10px 30px rgba(22,33,46,0.18);
+  border: 1px solid var(--ink-2);
+}
+section pre code { color: inherit; background: transparent; }
+section :not(pre) > code {
+  font-family: var(--font-mono);
+  background: var(--paper-alt);
+  color: var(--teal-deep);
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.86em;
+}
+section.terminal { background: var(--paper-alt); }
+
+/* ---------- header / footer / pagination ---------- */
+section header {
+  color: var(--teal-deep);
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  left: 74px; top: 26px;
+}
+section footer {
+  color: var(--text-2);
+  font-size: 14px;
+  left: 74px; bottom: 22px;
+}
+section::after { /* pagination */
+  color: var(--text-2);
+  font-size: 15px;
+  font-weight: 600;
+  right: 30px; bottom: 22px;
+}
+
+/* ===================================================================== */
+/* dark archetypes                                                       */
+/* ===================================================================== */
+section.cover, section.section, section.claim, section.cta.dark {
+  background: var(--ink);
+  color: #EAF1F0;
+}
+/* all heading levels + body text go light on dark archetypes */
+section.cover :is(h1,h2,h3,h4,p,li),
+section.section :is(h1,h2,h3,h4,p,li),
+section.claim :is(h1,h2,h3,h4,p,li,blockquote),
+section.cta.dark :is(h1,h2,h3,h4,p,li) { color: #EAF1F0; }
+section.cover :is(h2,h3,h4),
+section.section :is(h3,h4),
+section.claim :is(h2,h3,h4),
+section.cta.dark :is(h2,h3,h4) { border: 0; }
+/* keep cta.dark h2 underline accent */
+section.cta.dark h2 { border-bottom: 3px solid var(--teal); }
+section.cover strong, section.section strong, section.claim strong, section.cta.dark strong { color: var(--teal); }
+section.cover a, section.section a, section.claim a, section.cta a { color: var(--teal); border-bottom-color: var(--teal); }
+/* takeaway callout is a light tint; neutralize it on dark slides */
+section.cover > p:last-of-type:has(> strong),
+section.section > p:last-of-type:has(> strong),
+section.claim > p:last-of-type:has(> strong),
+section.cta.dark > p:last-of-type:has(> strong) {
+  background: rgba(0,180,160,0.14); color: #EAF1F0;
+}
+
+/* cover (title slide) */
+section.cover {
+  justify-content: flex-end;
+  padding: 74px;
+  background:
+    radial-gradient(1200px 500px at 12% 0%, rgba(0,180,160,0.16), transparent 60%),
+    var(--ink);
+}
+section.cover h1 {
+  font-size: 108px; font-weight: 900; letter-spacing: -0.02em;
+  margin: 0 0 4px; line-height: 1.0;
+}
+section.cover h2 {
+  font-size: 40px; font-weight: 700; border: 0; padding: 0;
+  color: var(--teal); margin: 0 0 18px;
+}
+section.cover h3 { font-size: 26px; font-weight: 400; color: #AFC3C0; margin: 0; }
+
+/* section divider */
+section.section {
+  justify-content: center;
+}
+section.section h1 {
+  font-size: 60px; font-weight: 900; letter-spacing: -0.01em;
+  border-left: 8px solid var(--teal); padding-left: 28px; margin: 0;
+}
+section.section h2 {
+  font-size: 54px; border: 0; padding-left: 28px;
+  border-left: 8px solid var(--teal);
+}
+section.section.demo { background: var(--teal-deep); }
+section.section.demo h1, section.section.demo h2 { border-left-color: #EAF1F0; color: #FFFFFF; }
+
+/* big single claim */
+section.claim { justify-content: center; align-items: flex-start; }
+section.claim h1 { font-size: 64px; font-weight: 900; line-height: 1.2; border: 0; }
+section.claim blockquote { border: 0; margin: 0; padding: 0; }
+section.claim blockquote h1 { color: #FFFFFF; }
+
+/* stat slide: emphasize numbers (compact so 5 rows + takeaway fit) */
+section.stat table { margin: 6px 0; }
+section.stat table td { font-size: 25px; padding: 7px 16px; }
+section.stat table td:last-child { color: var(--teal-deep); font-weight: 900; font-size: 40px; text-align: right; }
+section.stat > p:last-of-type:has(> strong) { margin-top: 12px; font-size: 27px; }
+
+/* cta */
+section.cta { background: var(--paper-alt); }
+section.cta.dark pre { background: #0E1620; }
+
+/* plain (one word centered) / colophon (quiet footer slide) */
+section.plain { justify-content: center; align-items: center; text-align: center; }
+section.plain h1 { font-size: 72px; border: 0; }
+section.colophon { color: var(--text-2); font-size: 18px; justify-content: flex-end; }
+section.colophon h2 { font-size: 22px; color: var(--text-2); border: 0; }
+
+/* hide chrome on cover / divider / claim / plain / colophon */
+section.cover::after, section.section::after, section.claim::after,
+section.plain::after, section.colophon::after { content: ''; }
