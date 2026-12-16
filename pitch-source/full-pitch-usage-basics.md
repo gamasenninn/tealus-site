@@ -179,7 +179,7 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 入力欄が空のときの右の**マイク**をタップ → 録音して「送信」。
 
-<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="display:flex;gap:40px;align-items:center;margin-top:4px">
 <div style="flex:1;min-width:0">
 
 - 送った音声は**自動で文字起こし**され、吹き出しの下に文章が出ます
@@ -187,7 +187,10 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 - うまくいかなかったときは「**再文字起こし**」でやり直し（前の結果は履歴に残ります）
 
 </div>
-<img src="img/voice-bubble.png" alt="音声メッセージと文字起こし（編集・再文字起こし）" style="flex:0 0 auto;max-width:320px;max-height:290px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+<div style="flex:0 0 auto;display:flex;flex-direction:column;gap:12px;align-items:center">
+<img src="img/voice-recording.png" alt="入力欄のマイクをタップして録音中の画面（録音中・波形・送信）" style="max-width:255px;max-height:175px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+<img src="img/voice-bubble.png" alt="音声メッセージと文字起こし（編集・再文字起こし）" style="max-width:255px;max-height:155px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 </div>
 
 **声で送っても、あとから文字で読み返せる。手がふさがっていても使えます。**
