@@ -58,8 +58,9 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 </svg>
 </figure>
 
-1. **入れる** — アプリを入れる（PWA）　2. **入る** — ログイン　3. **話す** — メッセージ
-4. **作る** — 相手・グループ　5. **送る** — 写真・ファイル　6. **声** — 音声メッセージ
+1\. **入れる** — アプリを入れる（PWA）　2. **入る** — ログイン　3. **話す** — メッセージ
+
+4\. **作る** — 相手・グループ　5. **送る** — 写真・ファイル　6. **声** — 音声メッセージ
 
 **この 6 つを順に触れば、ひと通り使えます。応用はその先で。**
 
@@ -189,7 +190,7 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 </div>
 <div style="flex:0 0 auto;display:flex;flex-direction:column;gap:12px;align-items:center">
 <img src="img/voice-recording.png" alt="入力欄のマイクをタップして録音中の画面（録音中・波形・送信）" style="max-width:255px;max-height:175px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
-<img src="img/voice-bubble.png" alt="音声メッセージと文字起こし（編集・再文字起こし）" style="max-width:255px;max-height:155px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+<img src="img/voice-bubble.png" alt="音声メッセージと文字起こし（編集・再文字起こし）" style="max-width:300px;max-height:150px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
 </div>
 </div>
 
@@ -199,12 +200,12 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 ## 困っても、だいじょうぶ
 
-はじめてでも、失敗して困らないようになっています。
+はじめてでも、困りにくいようにしてあります。
 
 - **送れなかったとき**: 文は入力欄に残り、理由が出ます（黙って消えません）
 - **つながらないとき**: 「Tealus につながっていません」で待機し、電波が戻れば自動で再接続
-- **ログインの期限**: 使っていれば自動で延びます（最初のログインから 30 日で再ログイン）
-- 押しても動かないように見えた操作も、今は**理由が出ます**
+- **ログインの期限**: 使っていれば自動で延びます（最初のログインから 30 日、7 日以上使わないと再ログイン）
+- 削除・リアクションなどの操作が失敗したときも、**理由が出ます**
 
 **失敗しても理由が出て、やり直せる。こわがらず触ってください。**
 
