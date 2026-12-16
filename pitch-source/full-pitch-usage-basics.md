@@ -10,7 +10,7 @@ footer: '2026 / OSS / MIT License'
 Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 正典: docs.tealus.dev/guide/ の「基本操作」(setup / login / chat / group / media / voice)
 狙い: 実際の画面を触りながら迷わない・段階的に学べる。6 ステップ。
-小野さん依頼 (2026-12-16, ドキュメント検証ルーム f3e66f11)。音声ナレーションは未付与 (別途)。
+小野さん依頼 (2026-12-16, ドキュメント検証ルーム f3e66f11)。実スクショ (docs/images/screens) + Aivis 音声ナレーション付き。
 -->
 
 <!-- _class: cover -->
@@ -80,9 +80,16 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 管理者から届いた**ユーザー ID** と**パスワード**を入れて「ログイン」。
 
+<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="flex:1;min-width:0">
+
 - 仮パスワードのままなら、最初に新しいパスワード（**8 文字以上**）へ変更します
 - ログインすると「**ホーム**」が開き、お知らせが並びます
 - 画面のいちばん下のタブは **ホーム / トーク / 設定** の 3 つ。会話は「**トーク**」から
+
+</div>
+<img src="img/login.png" alt="ログイン画面" style="flex:0 0 auto;max-width:235px;max-height:340px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 
 **会話はすべて、下の「トーク」タブから。まずはここを開きます。**
 
@@ -92,27 +99,17 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 トーク一覧から相手やグループを開き、下の入力欄に文字を入れて送ります。
 
-<figure style="margin:0">
-<svg viewBox="0 0 1180 180" role="img" aria-label="入力欄。左に＋(写真・ファイル)とスタンプ、中央に入力欄、右は空ならマイク・文字を入れると送信▶" style="width:100%;height:auto;font-family:'Inter','Noto Sans JP',sans-serif">
-  <rect x="16" y="28" width="1148" height="88" rx="44" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="2"/>
-  <circle cx="74" cy="72" r="28" fill="#F4F9F8" stroke="#DCE6E4" stroke-width="2"/>
-  <line x1="74" y1="58" x2="74" y2="86" stroke="#00796B" stroke-width="4" stroke-linecap="round"/>
-  <line x1="60" y1="72" x2="88" y2="72" stroke="#00796B" stroke-width="4" stroke-linecap="round"/>
-  <text x="14" y="150" text-anchor="start" fill="#5C7079" font-size="16">写真・ファイル</text>
-  <circle cx="150" cy="72" r="26" fill="#F4F9F8" stroke="#DCE6E4" stroke-width="2"/>
-  <circle cx="142" cy="67" r="2.6" fill="#00796B"/><circle cx="158" cy="67" r="2.6" fill="#00796B"/>
-  <path d="M140,78 Q150,86 160,78" fill="none" stroke="#00796B" stroke-width="2.6" stroke-linecap="round"/>
-  <text x="205" y="150" text-anchor="start" fill="#5C7079" font-size="16">スタンプ</text>
-  <rect x="196" y="50" width="800" height="44" rx="22" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5"/>
-  <text x="220" y="79" fill="#9AA7AD" font-size="23">メッセージを入力…</text>
-  <circle cx="1092" cy="72" r="32" fill="#00B4A0"/>
-  <path d="M1080,56 L1080,88 L1108,72 z" fill="#FFFFFF"/>
-  <text x="1078" y="150" text-anchor="middle" fill="#5C7079" font-size="16">空ならマイク / 書けば送信</text>
-</svg>
-</figure>
+<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="flex:1;min-width:0">
 
 - 送信は右の **▶**、または **Ctrl+Enter**（Mac は ⌘+Enter）。**Enter は改行**です
+- 入力欄が**空ならマイク**、文字を**書くと送信（▶）** に変わります
+- 左の **＋** は写真・ファイル、顔マークはスタンプ
 - 届いた便はその場に出て、閉じていれば一覧に**未読の数**が付きます
+
+</div>
+<img src="img/chat-room.png" alt="トーク画面（メッセージと入力欄）" style="flex:0 0 auto;max-width:235px;max-height:340px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 
 **入力欄の右は「空ならマイク・書けば送信」。これだけで会話できます。**
 
@@ -122,10 +119,17 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 メッセージを**長押し**（PC では右クリック）すると、できることのメニューが開きます。
 
+<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="flex:1;min-width:0">
+
 - **リプライ**: その発言を引用して返信（引用をタップで元の発言へジャンプ）
 - **メッセージを編集**: 自分の発言を直す（部屋の設定で許されている場合。「(編集済み)」が付きます）
 - **削除**: 自分の発言を消す（相手の発言は消せません）
 - ほかに **コピー / 転送 / タグ / TODO**、いちばん上の絵文字は**リアクション**
+
+</div>
+<img src="img/chat-menu.png" alt="メッセージの長押しメニュー" style="flex:0 0 auto;max-width:235px;max-height:340px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 
 **迷ったら長押し。そのメッセージにできることが、全部そこに出ます。**
 
@@ -135,10 +139,17 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 トーク一覧の右上の **＋（新規作成）** から始めます。
 
+<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="flex:1;min-width:0">
+
 - **1 対 1 トーク**: 相手を選ぶと専用の部屋ができます（同じ相手とは重複しません）
 - **グループ作成**: 名前を入れ、メンバーを選んで「作成」
 - メンバーを選ばずに作ると、**自分だけのメモ**になります
 - 使わない部屋は長押しで「**一覧から隠す**」（新しい便が来れば自動で戻ります）
+
+</div>
+<img src="img/group-create.png" alt="グループ作成画面" style="flex:0 0 auto;max-width:285px;max-height:320px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 
 **「＋」から、話したい相手・グループ・自分用メモまで。**
 
@@ -146,12 +157,19 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 ## STEP 5 ー 写真・ファイルを送る
 
-入力欄の左の **＋** から、画像・動画・ファイルを選んで送ります。端末の容量は使いません（サーバー保存）。
+入力欄の左の **＋** から、画像・動画・ファイルを送れます。
 
-- 送れるもの: 画像 / 動画 / PDF・Word・Excel / CSV・Markdown・JSON
+<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="flex:1;min-width:0">
+
+- 送れるもの: 画像 / 動画 / PDF・Word・Excel / CSV ほか
 - 上限: **画像 10MB・動画 1GB・その他 100MB**（超えると理由が出ます）
-- 画像はタップで全画面ビューア。何枚か送ると自動でグリッドに並びます
-- スマホの他のアプリの「共有」からも、Tealus の部屋へ送れます
+- 画像はタップで全画面。まとめて送ると自動でグリッド表示
+- 端末の容量は使いません（サーバー保存）。「共有」からも送れます
+
+</div>
+<img src="img/media-grid.png" alt="写真をまとめて送った例（グリッド表示）" style="flex:0 0 auto;max-width:285px;max-height:320px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 
 **左の「＋」が、写真とファイルの入口です。**
 
@@ -161,9 +179,16 @@ Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
 
 入力欄が空のときの右の**マイク**をタップ → 録音して「送信」。
 
+<div style="display:flex;gap:46px;align-items:center;margin-top:4px">
+<div style="flex:1;min-width:0">
+
 - 送った音声は**自動で文字起こし**され、吹き出しの下に文章が出ます
 - 名前の聞き違いなどは、文字起こしの下の「**編集**」で直せます（原音を聴きながら）
 - うまくいかなかったときは「**再文字起こし**」でやり直し（前の結果は履歴に残ります）
+
+</div>
+<img src="img/voice-bubble.png" alt="音声メッセージと文字起こし（編集・再文字起こし）" style="flex:0 0 auto;max-width:320px;max-height:290px;width:auto;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(22,33,46,.16);border:1px solid #DCE6E4">
+</div>
 
 **声で送っても、あとから文字で読み返せる。手がふさがっていても使えます。**
 
