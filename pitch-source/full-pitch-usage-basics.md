@@ -6,13 +6,6 @@ header: 'Tealus — 基本の使い方'
 footer: '2026 / OSS / MIT License'
 ---
 
-<!--
-Pitch: 使い方（基本） / 新規ユーザー向けオンボーディング
-正典: docs.tealus.dev/guide/ の「基本操作」(setup / login / chat / group / media / voice)
-狙い: 実際の画面を触りながら迷わない・段階的に学べる。6 ステップ。
-小野さん依頼 (2026-12-16, ドキュメント検証ルーム f3e66f11)。実スクショ (docs/images/screens) + Aivis 音声ナレーション付き。
--->
-
 <!-- _class: cover -->
 
 # Tealus

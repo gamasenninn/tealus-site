@@ -6,14 +6,6 @@ header: 'Tealus — 使い方の続き'
 footer: '2026 / OSS / MIT License'
 ---
 
-<!--
-Pitch: 使い方の続き（応用編） / 基本編を終えた人向け
-正典: docs.tealus.dev/guide/advanced/ の「応用機能」
-狙い: 必要なものから拾う。1 機能 = どのボタンをどう押すか + 実画面 + まとめ。4 章 15 枚。
-姉妹: 基本の使い方 (/pitch/usage/)。小野さん依頼 (2026-12-16, ドキュメント検証ルーム)。Fable と共同でアウトライン設計。
-実スクショ (docs/images/screens) + Aivis 音声ナレーション。無い画面は文字のみ (画面を創作しない)。
--->
-
 <!-- _class: cover -->
 
 # Tealus

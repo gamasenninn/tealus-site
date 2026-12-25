@@ -6,15 +6,6 @@ header: 'Tealus — 内部エージェントと外部エージェント'
 footer: '2026 / OSS / MIT License'
 ---
 
-<!--
-Pitch: 内部エージェントと外部エージェント / 開発者向け（仕組みまで）
-正典: docs.tealus.dev dev/agents.md + dev/ai-architecture.md + 本体 CHANGELOG [0.15.0] + 本体 docs/18_ローカルハーネスLH設計.md
-背骨（小野さん Q0, 2026-12-20）: 内部=Tealus 内で完結する備え付け(agent-server の Light/Deep)。頭脳は差し替え可=クラウド API / 外部サブスク / 外に出したくなければローカルエージェント(LH)。外部=CC ブリッジで手元の Claude Code・Codex を接続。
-Fable 監査 1 周目を反映（M1 プロセス境界=振り分けは agent-server の Router / M2 v0.15.0 本体受付は @cc- だけ / M3 受け箱 append・id だけは配達役の境界 / M4-M6 ローカルは実験・本番未接続・「外に出さない」は未約束）。
-★正直さ: ローカル(LH, npm run lh)は v0.15.0 で試験 CLI のみ・既定オフ。ai_local_only は本版で未稼働(migration 058 未配置・画面後の版・PUT で送ると 500)。完成機能/選択肢のように言い切らない。
-★数字: 共通 MCP 22。Light v2・Deep(codex) は send_file 追加で 23。本体は tealus-mcp #v0.22.0。画面の創作なし・図は「仕組みの図/設計の図(案)」と明記。CJK bold は閉じ ** を句読点の前に。
--->
-
 <!-- _class: cover -->
 
 # Tealus

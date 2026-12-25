@@ -6,15 +6,6 @@ header: 'Tealus — LINE Bridge 連携'
 footer: '2026 / OSS / MIT License'
 ---
 
-<!--
-Pitch: LINE Bridge 連携 / 採用検討者・情シス向け
-正典: docs.tealus.dev/guide/integration/line-bridge.md + faq.md + 本体 docs/setup-line-bridge.md + guide/basic/voice.md + guide/*/media.md + admin/dictionary.md
-背骨: 『LINE で送って、Tealus に残す』。アプリは LINE のまま、記録と検索/AI は Tealus。UC1=現場・協力会社の報告を 1 部屋に集める / UC3=音声→自動文字起こし→検索/AI。
-小野さん依頼 (2026-12-17, ドキュメント検証ルーム)。Fable と共同レビュー → docs 照合して正直化。
-★ 既存グループは使えない(LINE 仕様)→新規グループ必須。★ 送信者は「LINE Bridge」+本文頭に [氏名@グループ名]。★ スクショは Tealus の通常例(LINE 由来の見た目とは送信者表示が違う)。★ 受け取りだけ(一方通行)。★ 辞書は文字起こしに inject(人の修正履歴から gate 付きで育つ)。★ 複利の言い切り禁止。★ 音声文字起こし既定 OpenAI(外部)。
-実スクショ (docs/images/screens) + 自作の流れ図 + Aivis 音声。画面を創作しない。
--->
-
 <!-- _class: cover -->
 
 # Tealus
