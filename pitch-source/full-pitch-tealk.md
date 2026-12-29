@@ -16,7 +16,7 @@ footer: '2026 / tealk（MIT・GitHub 公開）'
 
 ---
 
-## 課題 — 作業はターミナル。でも会話はブラウザに取られる
+## 課題 — 作業はターミナル、会話はブラウザに取られる
 
 サーバーを触っている最中、ログを追っている最中に、部屋のやりとりだけブラウザへ切り替えるのは地味に止まります。
 
@@ -29,7 +29,7 @@ footer: '2026 / tealk（MIT・GitHub 公開）'
 
 ---
 
-## これ 1 つ — ターミナルのまま。ssh の箱なら、何も入れずに
+## これ 1 つ — ターミナルのまま。配り方は ssh だけ
 
 <div style="display:flex;gap:40px;margin-top:6px">
 <div style="flex:1;min-width:0">
@@ -54,10 +54,10 @@ footer: '2026 / tealk（MIT・GitHub 公開）'
 
 ---
 
-## 全体の形 — 手元でも、ssh の箱越しでも、口はブラウザと同じ
+## 全体の形 — 手元でも ssh 越しでも、口は同じ
 
 <div style="text-align:center;margin-top:4px">
-<svg viewBox="0 0 1180 440" role="img" aria-label="手元の tealk は REST と socket.io で Tealus 本体へ。使う人の PC は ssh だけで ssh の箱に入り、箱の中の tealk が同じ口で Tealus 本体へ。Tealus 本体はコードを変えず、部屋で人と AI が受け取る" style="width:100%;max-width:1180px;height:auto;font-family:'Noto Sans JP',sans-serif">
+<svg viewBox="0 0 1180 440" role="img" aria-label="手元の tealk は REST と socket.io で Tealus 本体へ。使う人の PC は ssh だけで ssh の箱に入り、箱の中の tealk が同じ口で Tealus 本体へ。Tealus 本体はコードを変えず、部屋で人と AI が受け取る" style="width:100%;max-width:1040px;height:auto;font-family:'Noto Sans JP',sans-serif">
   <defs>
     <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5C7079"/></marker>
   </defs>
@@ -83,16 +83,16 @@ footer: '2026 / tealk（MIT・GitHub 公開）'
   <text x="1029" y="221" text-anchor="middle" fill="#5C7079" font-size="12">人 ＋ AI（@cc-）</text>
   <!-- arrows -->
   <line x1="232" y1="99" x2="600" y2="195" stroke="#5C7079" stroke-width="2.2" marker-end="url(#ar)"/>
-  <text x="300" y="128" fill="#00796B" font-size="12.5" font-weight="700">読む＝REST・書く/新着＝socket.io</text>
+  <text x="248" y="95" fill="#00796B" font-size="12.5" font-weight="700" stroke="#FFFFFF" stroke-width="3.6" stroke-linejoin="round" paint-order="stroke">読む＝REST・書く/新着＝socket.io</text>
   <line x1="232" y1="353" x2="296" y2="353" stroke="#5C7079" stroke-width="2.2" marker-end="url(#ar)"/>
-  <text x="236" y="404" fill="#00796B" font-size="12.5" font-weight="700">ssh だけ</text>
+  <text x="236" y="404" fill="#00796B" font-size="12.5" font-weight="700" stroke="#FFFFFF" stroke-width="3.4" stroke-linejoin="round" paint-order="stroke">ssh だけ</text>
   <line x1="536" y1="350" x2="640" y2="252" stroke="#5C7079" stroke-width="2.2" marker-end="url(#ar)"/>
-  <text x="540" y="312" fill="#5C7079" font-size="11.5">同じ口で本体へ</text>
+  <text x="398" y="306" fill="#5C7079" font-size="11.5" stroke="#FFFFFF" stroke-width="3.4" stroke-linejoin="round" paint-order="stroke">同じ口で本体へ</text>
   <line x1="830" y1="205" x2="898" y2="205" stroke="#5C7079" stroke-width="2.2" marker-end="url(#ar)"/>
 </svg>
 </div>
 
-**手元でも ssh 越しでも、Tealus から見れば「ブラウザと同じ口」。本体はそのまま。**
+**手元でも ssh 越しでも、Tealus から見れば同じ口。本体はそのまま。**
 
 ---
 
@@ -197,7 +197,7 @@ footer: '2026 / tealk（MIT・GitHub 公開）'
 
 ---
 
-## ファイル — 一覧・取る・上げる。ssh 越しは線でバイトを運ぶ
+## ファイル — 一覧・取る・上げる。ssh 越しは線で運ぶ
 
 <div style="background:#1E272B;border-radius:10px;padding:16px 22px;font-family:'Consolas','Noto Sans Mono',monospace;font-size:14px;line-height:1.7;color:#D7E0E3;text-align:left;max-width:920px;margin:8px auto">
 <span style="color:#7FB3A8">$ ssh tterm tealk files 倉庫</span><br>
@@ -233,7 +233,7 @@ footer: '2026 / tealk（MIT・GitHub 公開）'
 
 ---
 
-## 既読と通知 — 画面で見せたぶんまで。ブラウザと同じ決まりで
+## 既読と通知 — 画面で見せたぶんまで、同じ決まりで
 
 <div style="display:flex;gap:40px;margin-top:6px">
 <div style="flex:1;min-width:0">
